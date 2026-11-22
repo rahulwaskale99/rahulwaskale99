@@ -5,8 +5,9 @@ Java backend developer building focused, production-style projects — where the
 ## Selected projects
 
 ### [rate-limiter](https://github.com/rahulwaskale99/rate-limiter)
-Zero-dependency Java 21 rate limiting library.
-- Token bucket and fixed window use CAS-based state updates; sliding window uses a short synchronized section
+Zero-runtime-dependency Java 21 library with token bucket, leaky-bucket-style admission, sliding window log, and fixed window algorithms.
+- Token bucket, leaky-bucket admission, and fixed window use CAS-based state updates; sliding window uses a short synchronized section
+- The leaky-bucket implementation makes an allow/reject decision; it does not queue or pace downstream work
 - Tests cover fake-clock behavior and a 1,000-virtual-thread contention check for admission limits
 - Not in this version: composite limiters, keyed registry, and Redis-backed distributed limits
 
