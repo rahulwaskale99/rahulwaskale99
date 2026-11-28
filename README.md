@@ -5,7 +5,7 @@ I'm a Java backend developer who likes building useful systems and understanding
 ## Selected projects
 
 ### [DevMind AI](https://github.com/rahulwaskale99/devmind-ai)
-I built DevMind AI for developers who want to ask questions about their own engineering documents and still see where an answer came from. I use it as a way to explore a codebase, find details in technical docs, and revisit implementation decisions without losing the source trail.
+I built DevMind AI for developers who need to query their own engineering documents and verify answers against source citations. I use it to find details in technical docs and revisit implementation decisions. WASKEL also analyzes uploaded Java/Spring repository ZIPs into source-linked architecture graphs, so I can inspect dependencies, trace request flows and compare captured behaviour across baseline and candidate versions.
 
 - Java 21, Spring Boot 3.4, Spring AI core interfaces, PostgreSQL and pgvector
 - Uploads text, source/configuration files, Markdown and text-based PDFs; parses and chunks documents for background embedding
@@ -13,7 +13,8 @@ I built DevMind AI for developers who want to ask questions about their own engi
 - JWT authentication, saved conversations, rolling per-user request quota, and ingestion retry/recovery
 - Local deterministic providers work without an external API key; optional OpenAI-compatible providers are supported
 - Docker Compose, Flyway migrations, Maven wrapper, Swagger UI, Actuator and GitHub Actions CI
-- Current boundaries: no Redis/Kafka, multi-replica ingestion, OCR, streaming responses, automatic Git crawling or production hardening
+- WASKEL views: Architecture, Service Map, Call Graph, Impact and Request Flow, with optional Docker-isolated builds, selected tests, HTTP scenario replay and Change Replay Certificates
+- Current boundaries: no Redis/Kafka, AWS deployment, multi-replica ingestion, OCR, response streaming, automatic Git crawling or production hardening
 
 ### [rate-limiter](https://github.com/rahulwaskale99/rate-limiter)
 Zero-runtime-dependency Java 21 library with token bucket, leaky-bucket-style admission, sliding window log, and fixed window algorithms.
