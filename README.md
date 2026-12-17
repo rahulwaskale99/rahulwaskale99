@@ -4,6 +4,14 @@ I'm a Java backend developer who likes building useful systems and understanding
 
 ## Selected projects
 
+### [RepoScope](https://github.com/rahulwaskale99/reposcope)
+
+**[Open the live demo](https://rahulwaskale99.github.io/reposcope/)** · [Explore an Express pull request](https://rahulwaskale99.github.io/reposcope/?demo=pr) · [Watch the 10-second animation](https://rahulwaskale99.github.io/reposcope/images/demo.gif)
+
+I built RepoScope to answer a question I often have during code review. If I change this file, which tests should I check first? Each building in the 3D map represents a source file. Select a test to see the chain of imports that connects it to the change.
+
+[![RepoScope rotates the Axios code map, highlights files that depend on utils.js, and traces a test back to the changed file.](https://rahulwaskale99.github.io/reposcope/images/demo.gif)](https://rahulwaskale99.github.io/reposcope/)
+
 ### [DevMind AI](https://github.com/rahulwaskale99/devmind-ai)
 I built DevMind AI for developers who need to query their own engineering documents and verify answers against source citations. I use it to find details in technical docs and revisit implementation decisions. WASKEL also analyzes uploaded Java/Spring repository ZIPs into source-linked architecture graphs, so I can inspect dependencies, trace request flows and compare captured behaviour across baseline and candidate versions.
 
