@@ -16,11 +16,11 @@ I’m **Rahul Waskale** ([waskel_ji](https://github.com/rahulwaskale99)). I buil
 
 ## Developer tools
 
-**[Stressframe](https://github.com/rahulwaskale99/stressframe)** · [Inspect a failing checkout ↗](https://rahulwaskale99.github.io/stressframe/)
+**[Stressframe](https://github.com/rahulwaskale99/stressframe)** · [Test a public URL ↗](https://rahulwaskale99.github.io/stressframe/)
 
-A checkout passes on my laptop. What happens if someone taps twice or the network drops? I built Stressframe to replay the same browser flow under different conditions and show exactly which step failed.
+I built Stressframe to catch layout bugs across screen sizes. Paste a public URL, inspect the highlighted elements and save the report offline. For scripted tests, [see how a double-click can charge twice](https://rahulwaskale99.github.io/stressframe/replay/#0/double/4/compare).
 
-[![Stressframe compares browser runs, checks and screenshots across test conditions](gallery/stressframe.png)](https://rahulwaskale99.github.io/stressframe/)
+[![Stressframe tests a public website in seven browser conditions](gallery/stressframe.png)](https://rahulwaskale99.github.io/stressframe/)
 
 | **[FlowTape](https://github.com/rahulwaskale99/flowtape)** · API replay | **[Faultline](https://github.com/rahulwaskale99/faultline)** · System design |
 | :--- | :--- |
