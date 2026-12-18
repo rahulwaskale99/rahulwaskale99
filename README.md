@@ -1,4 +1,4 @@
-[![Rahul Waskale • Software engineer and creative developer • waskel_ji](gallery/header.svg)](https://github.com/rahulwaskale99)
+[![Rahul Waskale • Software engineer and creative developer • waskel_ji](gallery/waskel-ji.png)](https://github.com/rahulwaskale99)
 
 I’m **Rahul Waskale** ([waskel_ji](https://github.com/rahulwaskale99)). I build tools for developers and interactive experiences for everyone. I’ve turned pull requests into 3D cities, built an AI assistant that cites its sources, and made a photo studio where friends can meet again across decades.
 
