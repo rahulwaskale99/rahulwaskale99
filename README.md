@@ -1,43 +1,53 @@
-[![Rahul Waskale — Java backend engineer and developer tools creator](gallery/header.svg)](https://github.com/rahulwaskale99)
+[![Rahul Waskale • Software engineer and creative developer • waskel_ji](gallery/header.svg)](https://github.com/rahulwaskale99)
 
-I'm **Rahul Waskale** ([waskel_ji](https://github.com/rahulwaskale99)). I build Java and Spring Boot services, then build tools to see how they behave. My favorite question is *what happens when a request fails halfway through?*
+I’m **Rahul Waskale** ([waskel_ji](https://github.com/rahulwaskale99)). I build tools for developers and interactive experiences for everyone. I’ve turned pull requests into 3D cities, built an AI assistant that cites its sources, and made a photo studio where friends can meet again across decades.
 
-[**Project directory**](https://github.com/users/rahulwaskale99/projects/2) · [Developer tools](#developer-tools) · [Java and Spring Boot](#java-and-spring-boot) · [Interactive projects](#interactive-projects)
+[**Explore my projects**](https://github.com/users/rahulwaskale99/projects/2) · [Live demos](#try-something-i-built) · [Developer tools](#developer-tools) · [Backend engineering](#backend-engineering)
+
+## Try something I built
+
+| **[RepoScope](https://github.com/rahulwaskale99/reposcope)** · Code visualization | **[OmniSphere](https://github.com/rahulwaskale99/omnisphere)** · 3D nature atlas |
+| :--- | :--- |
+| [![RepoScope maps a changed file to its tests](gallery/reposcope.gif)](https://rahulwaskale99.github.io/reposcope/?demo=pr) | [![Earth as seen from orbit in OmniSphere](gallery/omnisphere.jpg)](https://rahulwaskale99.github.io/omnisphere/) |
+| I wanted to see how far a code change travels. [Trace an Express pull request to its tests ↗](https://rahulwaskale99.github.io/reposcope/?demo=pr) | I built a way to explore life at different scales. [Travel from Earth’s orbit to a human cell ↗](https://rahulwaskale99.github.io/omnisphere/) |
+| **[Reunion](https://github.com/rahulwaskale99/reunion)** · Computer vision | **[DevMind AI](https://github.com/rahulwaskale99/devmind-ai)** · AI and architecture |
+| [![Reunion slides between childhood and adulthood](gallery/reunion.jpg)](https://rahulwaskale99.github.io/reunion/) | [![DevMind AI architecture graph and code inspector](gallery/devmind.png)](https://github.com/rahulwaskale99/devmind-ai#readme) |
+| Match poses on your device, invite friends and export a short film. [Slide between the years ↗](https://rahulwaskale99.github.io/reunion/) | Ask questions about engineering docs and follow a request through Spring services. [See the source-linked graphs ↗](https://github.com/rahulwaskale99/devmind-ai#readme) |
 
 ## Developer tools
 
-### [FlowTape](https://github.com/rahulwaskale99/flowtape) · [Open the studio ↗](https://rahulwaskale99.github.io/flowtape/)
+**[Stressframe](https://github.com/rahulwaskale99/stressframe)** · [Inspect a failing checkout ↗](https://rahulwaskale99.github.io/stressframe/)
 
-I built FlowTape to reproduce a failed API call without waiting for the backend to fail again. Drop in a browser HAR recording, change a status or delay and export a single-file Node.js mock server. The sample checkout returns a **502** on the first payment and a **200** on retry.
+A checkout passes on my laptop. What happens if someone taps twice or the network drops? I built Stressframe to replay the same browser flow under different conditions and show exactly which step failed.
 
-[![FlowTape changes a failed payment response and exports the mock API](gallery/flowtape.gif)](https://rahulwaskale99.github.io/flowtape/)
+[![Stressframe compares browser runs, checks and screenshots across test conditions](gallery/stressframe.png)](https://rahulwaskale99.github.io/stressframe/)
 
-| [RepoScope](https://github.com/rahulwaskale99/reposcope) | [Faultline](https://github.com/rahulwaskale99/faultline) |
-| --- | --- |
-| [![RepoScope traces a changed file to a test through its import graph](gallery/reposcope.gif)](https://rahulwaskale99.github.io/reposcope/) | [![Faultline database failover simulator](gallery/faultline.png)](https://rahulwaskale99.github.io/faultline/) |
-| Trace a changed file through a 3D map to the tests that depend on it. [Review an Express pull request ↗](https://rahulwaskale99.github.io/reposcope/?demo=pr) | Take a database offline, rewind the outage and compare recovery strategies. [Run the drill ↗](https://rahulwaskale99.github.io/faultline/?view=drill) |
+| **[FlowTape](https://github.com/rahulwaskale99/flowtape)** · API replay | **[Faultline](https://github.com/rahulwaskale99/faultline)** · System design |
+| :--- | :--- |
+| [![Editing a failed payment and exporting a mock API](gallery/flowtape.gif)](https://rahulwaskale99.github.io/flowtape/) | [![Simulated database outage](gallery/faultline.png)](https://rahulwaskale99.github.io/faultline/?view=drill) |
+| Turn a browser HAR recording into a runnable Node.js mock server. [Replay a failed payment ↗](https://rahulwaskale99.github.io/flowtape/) | Take a database offline, rewind the outage and compare recovery policies. [Run an incident drill ↗](https://rahulwaskale99.github.io/faultline/?view=drill) |
 
-## Java and Spring Boot
+## Creative coding
 
-I work with Java 17 and 21, Spring Boot, REST APIs, Kafka, PostgreSQL and AWS. These are the projects I use to explore concurrency, service behavior and testing.
+| **[After Hours](https://github.com/rahulwaskale99/after-hours)** | **[Pocket Universe](https://github.com/rahulwaskale99/pocket-universe)** |
+| :--- | :--- |
+| [![City skyline at night](gallery/city.jpg)](https://rahulwaskale99.github.io/after-hours/) | [![Black hole and accretion disk](gallery/universe.jpg)](https://rahulwaskale99.github.io/pocket-universe/) |
+| [Build a city from your name and ride the night train ↗](https://rahulwaskale99.github.io/after-hours/) | [Orbit a black hole in a galaxy of 95,000 stars ↗](https://rahulwaskale99.github.io/pocket-universe/) |
 
-| Repository | What to look for |
-| --- | --- |
-| [DevMind AI](https://github.com/rahulwaskale99/devmind-ai) | Follow a request through Java services, search technical documents with citations and compare changes in isolated Docker runs. Built with Spring AI and pgvector. |
-| [Rate Limiter](https://github.com/rahulwaskale99/rate-limiter) | Four admission strategies, fake-clock tests and a contention test using 1,000 virtual threads. |
-| [Log Analyzer](https://github.com/rahulwaskale99/log-analyzer) | A streaming Java CLI that groups similar stack traces, finds error bursts and exports JSON. |
-| [Expense Tracker API](https://github.com/rahulwaskale99/expense-tracker-api) | Spring Boot validation, SQL monthly summaries, consistent error responses and MockMvc tests. |
+## Backend engineering
 
-## Interactive projects
+My background is in Java and Spring Boot. I’m especially interested in what happens under contention, how systems recover and how to test both.
 
-I also build things you can explore in a browser. Click any screenshot to try it.
+| Project | What I built |
+| :--- | :--- |
+| [Rate Limiter](https://github.com/rahulwaskale99/rate-limiter) | Four rate limiting strategies, deterministic clock tests and a stress test with 1,000 virtual threads. |
+| [Log Analyzer](https://github.com/rahulwaskale99/log-analyzer) | A streaming Java CLI that groups similar stack traces, detects error bursts and exports JSON. |
+| [Expense Tracker API](https://github.com/rahulwaskale99/expense-tracker-api) | A Spring Boot service with validation, monthly summaries in SQL and MockMvc tests. |
 
-| [OmniSphere](https://github.com/rahulwaskale99/omnisphere) | [Pocket Universe](https://github.com/rahulwaskale99/pocket-universe) |
-| --- | --- |
-| [![Interactive Earth atlas](gallery/omnisphere.jpg)](https://rahulwaskale99.github.io/omnisphere/) | [![Black hole and accretion disk](gallery/universe.jpg)](https://rahulwaskale99.github.io/pocket-universe/) |
-| [Explore Earth, animals and human cells ↗](https://rahulwaskale99.github.io/omnisphere/) | [Orbit a black hole and fly through a galaxy ↗](https://rahulwaskale99.github.io/pocket-universe/) |
-| **[After Hours](https://github.com/rahulwaskale99/after-hours)** | **[Reunion](https://github.com/rahulwaskale99/reunion)** |
-| [![After Hours city skyline](gallery/city.jpg)](https://rahulwaskale99.github.io/after-hours/) | [![Reunion childhood and adult comparison slider](gallery/reunion.jpg)](https://rahulwaskale99.github.io/reunion/) |
-| [Turn a name into a city and take the night train ↗](https://rahulwaskale99.github.io/after-hours/) | [Recreate an old photo with friends ↗](https://rahulwaskale99.github.io/reunion/) |
+## Tools I reach for
 
-**Have a bug or an idea?** Open an issue in the project’s repository. A small example and the behavior you expected are especially helpful.
+- **Web and graphics** · TypeScript, React, Three.js, WebGL, GLSL
+- **AI and media** · Spring AI, pgvector, MediaPipe, WebRTC
+- **Systems and delivery** · Java, Node.js, Spring Boot, PostgreSQL, Kafka, Docker, AWS, Playwright
+
+Found an interesting edge case? Open an issue on [the relevant repository](https://github.com/rahulwaskale99?tab=repositories) with the smallest example that reproduces it.
