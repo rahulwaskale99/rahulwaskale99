@@ -1,54 +1,43 @@
-# Hi, I'm Rahul 👋
+[![Rahul Waskale — Java backend engineer and developer tools creator](gallery/header.svg)](https://github.com/rahulwaskale99)
 
-I'm a Java backend developer who likes building useful systems and understanding what happens behind the API: data flow, security, concurrency, failure handling, and the trade-offs that come with each design.
+I'm **Rahul Waskale** ([waskel_ji](https://github.com/rahulwaskale99)). I build Java and Spring Boot services, then build tools to see how they behave. My favorite question is *what happens when a request fails halfway through?*
 
-## Selected projects
+[**Project directory**](https://github.com/users/rahulwaskale99/projects/2) · [Developer tools](#developer-tools) · [Java and Spring Boot](#java-and-spring-boot) · [Interactive projects](#interactive-projects)
 
-### [RepoScope](https://github.com/rahulwaskale99/reposcope)
+## Developer tools
 
-**[Open the live demo](https://rahulwaskale99.github.io/reposcope/)** · [Explore an Express pull request](https://rahulwaskale99.github.io/reposcope/?demo=pr) · [Watch the 10-second animation](https://rahulwaskale99.github.io/reposcope/images/demo.gif)
+### [FlowTape](https://github.com/rahulwaskale99/flowtape) · [Open the studio ↗](https://rahulwaskale99.github.io/flowtape/)
 
-I built RepoScope to answer a question I often have during code review. If I change this file, which tests should I check first? Each building in the 3D map represents a source file. Select a test to see the chain of imports that connects it to the change.
+I built FlowTape to reproduce a failed API call without waiting for the backend to fail again. Drop in a browser HAR recording, change a status or delay and export a single-file Node.js mock server. The sample checkout returns a **502** on the first payment and a **200** on retry.
 
-[![RepoScope rotates the Axios code map, highlights files that depend on utils.js, and traces a test back to the changed file.](https://rahulwaskale99.github.io/reposcope/images/demo.gif)](https://rahulwaskale99.github.io/reposcope/)
+[![FlowTape changes a failed payment response and exports the mock API](gallery/flowtape.gif)](https://rahulwaskale99.github.io/flowtape/)
 
-### [DevMind AI](https://github.com/rahulwaskale99/devmind-ai)
-I built DevMind AI for developers who need to query their own engineering documents and verify answers against source citations. I use it to find details in technical docs and revisit implementation decisions. WASKEL also analyzes uploaded Java/Spring repository ZIPs into source-linked architecture graphs, so I can inspect dependencies, trace request flows and compare captured behaviour across baseline and candidate versions.
+| [RepoScope](https://github.com/rahulwaskale99/reposcope) | [Faultline](https://github.com/rahulwaskale99/faultline) |
+| --- | --- |
+| [![RepoScope traces a changed file to a test through its import graph](gallery/reposcope.gif)](https://rahulwaskale99.github.io/reposcope/) | [![Faultline database failover simulator](gallery/faultline.png)](https://rahulwaskale99.github.io/faultline/) |
+| Trace a changed file through a 3D map to the tests that depend on it. [Review an Express pull request ↗](https://rahulwaskale99.github.io/reposcope/?demo=pr) | Take a database offline, rewind the outage and compare recovery strategies. [Run the drill ↗](https://rahulwaskale99.github.io/faultline/?view=drill) |
 
-- Java 21, Spring Boot 3.4, Spring AI core interfaces, PostgreSQL and pgvector
-- Uploads text, source/configuration files, Markdown and text-based PDFs; parses and chunks documents for background embedding
-- Retrieves user-scoped document chunks and returns answers with citations
-- JWT authentication, saved conversations, rolling per-user request quota, and ingestion retry/recovery
-- Local deterministic providers work without an external API key; optional OpenAI-compatible providers are supported
-- Docker Compose, Flyway migrations, Maven wrapper, Swagger UI, Actuator and GitHub Actions CI
-- WASKEL views: Architecture, Service Map, Call Graph, Impact and Request Flow, with optional Docker-isolated builds, selected tests, HTTP scenario replay and Change Replay Certificates
-- Current boundaries: no Redis/Kafka, AWS deployment, multi-replica ingestion, OCR, response streaming, automatic Git crawling or production hardening
+## Java and Spring Boot
 
-### [rate-limiter](https://github.com/rahulwaskale99/rate-limiter)
-Zero-runtime-dependency Java 21 library with token bucket, leaky-bucket-style admission, sliding window log, and fixed window algorithms.
-- Token bucket, leaky-bucket admission, and fixed window use CAS-based state updates; sliding window uses a short synchronized section
-- The leaky-bucket implementation makes an allow/reject decision; it does not queue or pace downstream work
-- Tests cover fake-clock behavior and a 1,000-virtual-thread contention check for admission limits
-- Not in this version: composite limiters, keyed registry, and Redis-backed distributed limits
+I work with Java 17 and 21, Spring Boot, REST APIs, Kafka, PostgreSQL and AWS. These are the projects I use to explore concurrency, service behavior and testing.
 
-### [log-analyzer](https://github.com/rahulwaskale99/log-analyzer)
-Zero-dependency CLI that turns log files into insight.
-- Streaming parser that folds multi-line stack traces into entries
-- Message normalization (ids → `*`) that groups "the same error" across thousands of lines
-- Burst detection with a resetting sliding window; text & JSON reports
+| Repository | What to look for |
+| --- | --- |
+| [DevMind AI](https://github.com/rahulwaskale99/devmind-ai) | Follow a request through Java services, search technical documents with citations and compare changes in isolated Docker runs. Built with Spring AI and pgvector. |
+| [Rate Limiter](https://github.com/rahulwaskale99/rate-limiter) | Four admission strategies, fake-clock tests and a contention test using 1,000 virtual threads. |
+| [Log Analyzer](https://github.com/rahulwaskale99/log-analyzer) | A streaming Java CLI that groups similar stack traces, finds error bursts and exports JSON. |
+| [Expense Tracker API](https://github.com/rahulwaskale99/expense-tracker-api) | Spring Boot validation, SQL monthly summaries, consistent error responses and MockMvc tests. |
 
-### [expense-tracker-api](https://github.com/rahulwaskale99/expense-tracker-api)
-Spring Boot 3 REST API for personal expenses, with a PostgreSQL profile.
-- CRUD with bean validation and consistent error shaping via `@RestControllerAdvice`
-- Monthly summaries aggregated in SQL through interface projections
-- Tests: Mockito service tests + MockMvc web-layer tests
+## Interactive projects
 
-## What I care about in code
+I also build things you can explore in a browser. Click any screenshot to try it.
 
-- Small, honest abstractions — trade-offs documented where the decision was made
-- Tests that pin down real behavior, including concurrency and failure paths
-- Using the simplest design that solves the actual problem
+| [OmniSphere](https://github.com/rahulwaskale99/omnisphere) | [Pocket Universe](https://github.com/rahulwaskale99/pocket-universe) |
+| --- | --- |
+| [![Interactive Earth atlas](gallery/omnisphere.jpg)](https://rahulwaskale99.github.io/omnisphere/) | [![Black hole and accretion disk](gallery/universe.jpg)](https://rahulwaskale99.github.io/pocket-universe/) |
+| [Explore Earth, animals and human cells ↗](https://rahulwaskale99.github.io/omnisphere/) | [Orbit a black hole and fly through a galaxy ↗](https://rahulwaskale99.github.io/pocket-universe/) |
+| **[After Hours](https://github.com/rahulwaskale99/after-hours)** | **[Reunion](https://github.com/rahulwaskale99/reunion)** |
+| [![After Hours city skyline](gallery/city.jpg)](https://rahulwaskale99.github.io/after-hours/) | [![Reunion childhood and adult comparison slider](gallery/reunion.jpg)](https://rahulwaskale99.github.io/reunion/) |
+| [Turn a name into a city and take the night train ↗](https://rahulwaskale99.github.io/after-hours/) | [Recreate an old photo with friends ↗](https://rahulwaskale99.github.io/reunion/) |
 
-## Reach me
-
-Open an issue on any of the repositories above — that's the easiest way to start a technical conversation.
+**Have a bug or an idea?** Open an issue in the project’s repository. A small example and the behavior you expected are especially helpful.
